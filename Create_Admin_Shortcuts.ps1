@@ -74,11 +74,7 @@ $Shortcuts = @(
     [pscustomobject]@{ExePath = 'https://www.7-zip.org/download.html'; Args = ""; LinkName = 'Web - 7-Zip'; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
     [pscustomobject]@{ExePath = 'https://www.ccleaner.com/ccleaner/builds'; Args = ""; LinkName = 'Web - CCleaner Portable '; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
     [pscustomobject]@{ExePath = 'https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html'; Args = ""; LinkName = 'Web - Putty'; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
-    [pscustomobject]@{ExePath = 'https://sc.computerstlouis.com/'; Args = ""; LinkName = 'CSTL Control'; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
     [pscustomobject]@{ExePath = 'https://www.advanced-ip-scanner.com/download/'; Args = ""; LinkName = 'Web - Advanced IP Scanner'; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
-    [pscustomobject]@{ExePath = 'https://monitoring.computerstlouis.com/WCC2/Home/Login?'; Args = ""; LinkName = 'CSTL Automate'; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
-    [pscustomobject]@{ExePath = 'https://support.computerstlouis.com/'; Args = ""; LinkName = 'CSTL Manage'; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
-    [pscustomobject]@{ExePath = 'https://computerstlouis.speedtestcustom.com/'; Args = ""; LinkName = 'CSTL SpeedTest'; IconPath = $env:windir + '\System32\SHELL32.dll,92'; Admin = $false}
 )
 
 # C:\WINDOWS\System32\netcenter.dll
